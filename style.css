@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SteepWrap — Стили школьного исследовательского проекта
+   SteppeWrap — Стили школьного исследовательского проекта
    Написано на понятном CSS3 с подробными комментариями для защиты перед жюри
    ========================================================================== */
 
@@ -67,8 +67,7 @@ header {
   border-bottom: 1px solid var(--border-color);
 }
 
-.container.nav,
-header > nav {
+.container.nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -97,17 +96,13 @@ header > nav {
 }
 
 /* Навигационное меню */
-nav[aria-label="Main navigation"],
-nav[aria-label="Основная навигация"],
-header .container.nav > nav,
-.nav-links {
+header nav {
   display: flex;
   align-items: center;
   gap: 22px;
 }
 
-nav a,
-.nav-links a {
+header nav a {
   color: var(--text-muted);
   text-decoration: none;
   font-weight: 500;
@@ -115,14 +110,12 @@ nav a,
   transition: color 0.2s ease;
 }
 
-nav a:hover,
-.nav-links a:hover {
+header nav a:hover {
   color: var(--green-main);
 }
 
 /* Подсветка активной страницы */
-nav a[aria-current="page"],
-.nav-links a[aria-current="page"] {
+header nav a[aria-current="page"] {
   color: var(--green-main);
   font-weight: 700;
   border-bottom: 2px solid var(--green-accent);
@@ -451,6 +444,128 @@ main .container > section:not(.team):not(.approach) {
 }
 
 /* --------------------------------------------------------------------------
+   8b. БЛОГ ФАКТОВ (blog.html) И АНОНС НА ГЛАВНОЙ
+   Чистые карточки без лишних «пилюль» в единой палитре SteppeWrap
+   -------------------------------------------------------------------------- */
+.blog-preview {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.blog-preview-action {
+  margin-bottom: 0;
+}
+
+.blog-preview-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--green-accent);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.blog-preview-link:hover,
+.blog-preview-link:focus-visible {
+  color: var(--green-main);
+  border-bottom-color: var(--green-accent);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.fact-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fact-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.fact-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-card h3 {
+  margin: 0;
+  color: var(--green-main);
+  font-size: 1.25rem;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.fact-card p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  max-width: 65ch;
+}
+
+.fact-metric {
+  color: var(--text-main);
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-source {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.fact-source a {
+  color: var(--green-accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.fact-source a:hover,
+.fact-source a:focus-visible {
+  color: var(--green-main);
+  border-bottom-color: var(--green-accent);
+}
+
+.blog-empty {
+  padding: 36px 28px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  text-align: center;
+}
+
+.blog-empty h2 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.blog-empty p {
+  margin: 0 auto;
+  max-width: 60ch;
+}
+
+/* --------------------------------------------------------------------------
    9. ПОДВАЛ САЙТА (footer)
    Тёмный экологичный зелёный цвет с аккуратными подписями
    -------------------------------------------------------------------------- */
@@ -489,6 +604,26 @@ body:has(.team) footer {
   }
 }
 
+@media (max-width: 768px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card,
+  .fact-card,
+  header nav a,
+  .blog-preview-link,
+  .fact-source a {
+    transition: none;
+  }
+}
+
 @media (max-width: 700px) {
   h1 {
     font-size: 1.9rem;
@@ -498,17 +633,13 @@ body:has(.team) footer {
     grid-template-columns: 1fr;
   }
 
-  .container.nav,
-  header > nav {
+  .container.nav {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
   }
 
-  nav[aria-label="Main navigation"],
-  nav[aria-label="Основная навигация"],
-  header .container.nav > nav,
-  .nav-links {
+  header nav {
     flex-wrap: wrap;
     gap: 14px;
     width: 100%;

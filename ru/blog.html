@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Метаданные страницы -->
+  <meta name="description" content="Блог научных фактов SteppeWrap: короткие проверенные заметки о биоупаковке, компостировании и стандартах испытаний.">
+  <meta property="og:title" content="Блог — SteppeWrap">
+  <meta property="og:description" content="Короткие проверенные заметки о биоупаковке, компостировании и стандартах испытаний.">
+  <title>Блог — SteppeWrap</title>
+</head>
+<body>
+
+  <!-- ШАПКА САЙТА (подставляется из partials/header-ru.html) -->
+  <!-- @include partials/header-ru.html root=".." home-href="../" home-label="Главная" active="blog" lang-url="../en/blog.html" -->
+
+  <!-- ОСНОВНОЙ КОНТЕНТ: БЛОГ НАУЧНЫХ ФАКТОВ -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">
+          <span>База заметок</span>
+        </div>
+        <h1>Факты и заметки о биоупаковке</h1>
+        <p class="lead">
+          Здесь команда SteppeWrap публикует короткие проверенные факты о
+          биоразлагаемых материалах, промышленном и домашнем компостировании,
+          стандартах и методиках испытаний.
+        </p>
+        <div class="hero-metadata">
+          <span>Компостирование</span>
+          <span aria-hidden="true">·</span>
+          <span>Стандарты</span>
+          <span aria-hidden="true">·</span>
+          <span>Материалы</span>
+          <span aria-hidden="true">·</span>
+          <span>Методика</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!--
+          ====================================================================
+          КАК ДОБАВИТЬ НОВУЮ ЗАМЕТКУ (инструкция для команды)
+          1. Скопируйте блок <article class="fact-card"> ниже.
+          2. Уберите символы HTML-комментария вокруг скопированного блока.
+          3. Заполните тему, дату, заголовок, текст (2–4 предложения) и источник.
+          4. При необходимости удалите блок .blog-empty после первой публикации.
+          5. Не забудьте добавить английский перевод в en/blog.html.
+          ====================================================================
+        -->
+
+        <div class="blog-grid">
+          <!-- Демонстрационная карточка для визуализации (замените или удалите перед финальной публикацией) -->
+          <article class="fact-card" id="demo-en-13432">
+            <div class="fact-meta">
+              <span>Пример для просмотра</span>
+              <span aria-hidden="true">·</span>
+              <span>Стандарты</span>
+              <span aria-hidden="true">·</span>
+              <time datetime="2026-12-24">24 декабря 2026</time>
+            </div>
+            <h3>Почему «биоразлагаемая» упаковка не всегда подходит для домашнего компоста</h3>
+            <p>
+              Маркировка «биоразлагаемый» сама по себе не задаёт ни срок, ни
+              температуру распада. Компостируемые материалы проверяют по строгим
+              стандартам — например, EN 13432, который моделирует промышленную
+              установку, а не холодную садовую кучу.
+            </p>
+            <p class="fact-metric">58 °C ± 2 °C · не менее 90 % разложения за 180 дней</p>
+            <div class="fact-source">
+              Источник: <a href="https://www.european-bioplastics.org/" target="_blank" rel="noopener noreferrer">European Bioplastics (справочник по EN 13432)</a>
+            </div>
+          </article>
+
+          <!--
+          <article class="fact-card" id="primer-fakta">
+            <div class="fact-meta">
+              <span>Стандарты</span>
+              <span aria-hidden="true">·</span>
+              <time datetime="2026-12-24">24 декабря 2026</time>
+            </div>
+            <h3>Заголовок короткого факта</h3>
+            <p>
+              Краткое пояснение простыми словами (2–4 предложения): что именно
+              означает этот факт и почему он важен для исследования биоупаковки.
+            </p>
+            <p class="fact-metric">Необязательный ориентир: значение · условие</p>
+            <div class="fact-source">
+              Источник: <a href="https://example.org" target="_blank" rel="noopener noreferrer">Название документа или организации</a>
+            </div>
+          </article>
+          -->
+        </div>
+
+        <!-- Состояние до первой публикации (раскомментируйте, если удалите все карточки) -->
+        <!--
+        <div class="blog-empty">
+          <h2>Первые заметки готовятся к публикации</h2>
+          <p>
+            Мы публикуем факты только после проверки терминов, условий испытаний
+            и первоисточников. Скоро здесь появятся первые карточки команды SteppeWrap.
+          </p>
+        </div>
+        -->
+
+        <!-- @include partials/note-ru.html -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ САЙТА (подставляется из partials/footer-ru.html) -->
+  <!-- @include partials/footer-ru.html -->
+</body>
+</html>

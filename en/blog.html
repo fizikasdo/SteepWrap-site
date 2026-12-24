@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Page metadata -->
+  <meta name="description" content="SteppeWrap blog: short verified notes on bio-based packaging, composting conditions, and testing standards.">
+  <meta property="og:title" content="Blog — SteppeWrap">
+  <meta property="og:description" content="Short verified notes on bio-based packaging, composting conditions, and testing standards.">
+  <title>Blog — SteppeWrap</title>
+</head>
+<body>
+
+  <!-- HEADER (loaded from partials/header-en.html) -->
+  <!-- @include partials/header-en.html root=".." home-href="../en/" home-label="Home" active="blog" lang-url="../ru/blog.html" -->
+
+  <!-- BLOG CONTENT -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">
+          <span>Research Notes</span>
+        </div>
+        <h1>Facts and Notes on Bio-Packaging</h1>
+        <p class="lead">
+          Here the SteppeWrap team publishes short, verified facts about
+          biodegradable packaging materials, industrial and home composting,
+          international standards, and testing methods.
+        </p>
+        <div class="hero-metadata">
+          <span>Composting</span>
+          <span aria-hidden="true">·</span>
+          <span>Standards</span>
+          <span aria-hidden="true">·</span>
+          <span>Materials</span>
+          <span aria-hidden="true">·</span>
+          <span>Methodology</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!--
+          ====================================================================
+          HOW TO ADD A NEW NOTE (quick guide for the team)
+          1. Copy the <article class="fact-card"> block below.
+          2. Remove the surrounding HTML comment markers from the copied block.
+          3. Fill in the topic, date, headline, short text (2–4 sentences), and source.
+          4. Remove or comment out the .blog-empty block after your first post.
+          5. Keep the Russian version in ru/blog.html in sync.
+          ====================================================================
+        -->
+
+        <div class="blog-grid">
+          <!-- Sample card for layout preview (replace or remove before final publishing) -->
+          <article class="fact-card" id="demo-en-13432">
+            <div class="fact-meta">
+              <span>Sample preview</span>
+              <span aria-hidden="true">·</span>
+              <span>Standards</span>
+              <span aria-hidden="true">·</span>
+              <time datetime="2026-12-24">December 24, 2026</time>
+            </div>
+            <h3>Why “biodegradable” packaging does not always break down in home compost</h3>
+            <p>
+              The label “biodegradable” alone does not specify a timeframe or
+              temperature. Certified compostable packaging is tested against
+              strict standards such as EN 13432, which simulates an industrial
+              facility rather than a cooler backyard pile.
+            </p>
+            <p class="fact-metric">58 °C ± 2 °C · at least 90% biodegradation within 180 days</p>
+            <div class="fact-source">
+              Source: <a href="https://www.european-bioplastics.org/" target="_blank" rel="noopener noreferrer">European Bioplastics (EN 13432 overview)</a>
+            </div>
+          </article>
+
+          <!--
+          <article class="fact-card" id="sample-fact">
+            <div class="fact-meta">
+              <span>Standards</span>
+              <span aria-hidden="true">·</span>
+              <time datetime="2026-12-24">December 24, 2026</time>
+            </div>
+            <h3>Headline of the short fact</h3>
+            <p>
+              Clear explanation in 2–4 sentences: what this fact means and why
+              it matters when studying alternative packaging materials.
+            </p>
+            <p class="fact-metric">Optional benchmark: value · condition</p>
+            <div class="fact-source">
+              Source: <a href="https://example.org" target="_blank" rel="noopener noreferrer">Document or organization name</a>
+            </div>
+          </article>
+          -->
+        </div>
+
+        <!-- Empty state before the first published note (uncomment if all cards are removed) -->
+        <!--
+        <div class="blog-empty">
+          <h2>First notes are being prepared</h2>
+          <p>
+            We publish facts only after verifying terminology, testing conditions,
+            and primary sources. The first SteppeWrap cards will appear here soon.
+          </p>
+        </div>
+        -->
+
+        <!-- @include partials/note-en.html -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (loaded from partials/footer-en.html) -->
+  <!-- @include partials/footer-en.html -->
+</body>
+</html>

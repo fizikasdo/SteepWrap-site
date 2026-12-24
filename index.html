@@ -8,7 +8,7 @@
   <!-- Метаданные страницы для поисковиков и соцсетей -->
   <meta name="description" content="SteppeWrap — школьный исследовательский проект в области биоразлагаемых упаковочных материалов.">
   <meta property="og:title" content="SteppeWrap — исследовательский проект">
-  <meta property="og:description" content="SteepWrap — школьный исследовательский проект в области биоразлагаемых упаковочных материалов.">
+  <meta property="og:description" content="SteppeWrap — школьный исследовательский проект в области биоразлагаемых упаковочных материалов.">
   <title>SteppeWrap — исследовательский проект</title>
 </head>
 <body>
@@ -17,29 +17,7 @@
        ШАПКА САЙТА (HEADER)
        Содержит название проекта (логотип) и основное навигационное меню
        ====================================================================== -->
-  <header>
-    <div class="container nav">
-      <!-- Логотип со стилизованным векторным значком листика -->
-      <a class="logo" href="./">
-        <svg class="logo-leaf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
-          <path d="M2 21c0-3 1.85-5.36 5.08-6"/>
-        </svg>
-        <span>SteppeWrap</span>
-      </a>
-      
-      <!-- Меню навигации и переключатель языка -->
-      <nav aria-label="Основная навигация">
-        <a href="#about">О проекте</a>
-        <a href="./ru/research.html">Исследование</a>
-        <a href="./ru/team.html">Команда</a>
-        <span aria-label="Язык" class="lang-switch">
-          <strong>RU</strong> |
-          <a href="./en/">EN</a>
-        </span>
-      </nav>
-    </div>
-  </header>
+  <!-- @include partials/header-ru.html root="." home-href="#about" home-label="О проекте" lang-url="./en/" -->
 
   <!-- ======================================================================
        ОСНОВНОЕ СОДЕРЖИМОЕ СТРАНИЦЫ (MAIN)
@@ -62,7 +40,7 @@
               полученные данные.
             </p>
             <div class="hero-metadata">
-              <span>Растительное сырье</span>
+              <span>Растительное сырьё</span>
               <span aria-hidden="true">·</span>
               <span>Лабораторные испытания</span>
               <span aria-hidden="true">·</span>
@@ -77,8 +55,7 @@
                 src="./src/assets/images/eco_packaging_sample_1791735045345.jpg" 
                 alt="Экспериментальные образцы биоразлагаемых упаковочных плёнок на основе растительного сырья в лаборатории"
                 class="hero-image"
-                referrerPolicy="no-referrer"
-              />
+              >
               <div class="hero-caption">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <circle cx="12" cy="12" r="10"/>
@@ -118,8 +95,7 @@
                 src="./src/assets/images/raw_components_lab_1791735057639.jpg" 
                 alt="Изучение растительных компонентов и природного сырья"
                 class="card-image"
-                referrerPolicy="no-referrer"
-              />
+              >
             </div>
             <div class="card-body">
               <div class="card-index">НАПРАВЛЕНИЕ 01</div>
@@ -138,8 +114,7 @@
                 src="./src/assets/images/testing_measurement_1791735070247.jpg" 
                 alt="Проведение точных физико-механических измерений образцов"
                 class="card-image"
-                referrerPolicy="no-referrer"
-              />
+              >
             </div>
             <div class="card-body">
               <div class="card-index">НАПРАВЛЕНИЕ 02</div>
@@ -158,8 +133,7 @@
                 src="./src/assets/images/degradation_analysis_1791735080671.jpg" 
                 alt="Анализ динамики поведения образцов и регистрация данных"
                 class="card-image"
-                referrerPolicy="no-referrer"
-              />
+              >
             </div>
             <div class="card-body">
               <div class="card-index">НАПРАВЛЕНИЕ 03</div>
@@ -173,16 +147,26 @@
         </div>
 
         <!-- Принцип научной добросовестности -->
-        <div class="note">
-          <strong>Принцип SteppeWrap:</strong>
-          выводы должны опираться на результаты экспериментов.
-          Пока данные не проверены, мы не заявляем о доказанных
-          преимуществах материала.
-        </div>
+        <!-- @include partials/note-ru.html -->
       </div>
     </section>
 
-    <!-- СЕКЦИЯ 3: Команда проекта -->
+    <!-- СЕКЦИЯ 3: Блог проекта -->
+    <section class="section blog-preview" id="blog">
+      <div class="container">
+        <h2>Блог фактов</h2>
+        <p>
+          Мы собираем короткие проверенные заметки о биоупаковке,
+          компостировании, международных стандартах и условиях испытаний —
+          каждый факт публикуется только после проверки источников.
+        </p>
+        <p class="blog-preview-action">
+          <a class="blog-preview-link" href="./ru/blog.html">Перейти в блог →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- СЕКЦИЯ 4: Команда проекта -->
     <section class="section" id="team">
       <div class="container">
         <h2>Команда проекта</h2>
@@ -199,12 +183,7 @@
   <!-- ======================================================================
        ПОДВАЛ САЙТА (FOOTER)
        ====================================================================== -->
-  <footer>
-    <div class="container">
-      <p><strong>SteppeWrap</strong> — школьный исследовательский проект в области экологических упаковочных материалов.</p>
-      <p>Научные утверждения публикуются только после проверки.</p>
-    </div>
-  </footer>
+  <!-- @include partials/footer-ru.html -->
 
 </body>
 </html>

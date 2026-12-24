@@ -1,0 +1,21 @@
+<header>
+  <div class="container nav">
+    <!-- Логотип со стилизованным векторным значком листика -->
+    <a class="logo" href="{{root}}/">
+      <!-- @include partials/logo-icon.html -->
+      <span>SteppeWrap</span>
+    </a>
+
+    <!-- Меню навигации и переключатель языка -->
+    <nav aria-label="Основная навигация">
+      <a href="{{home-href}}"{{active-home}}>{{home-label}}</a>
+      <a href="{{root}}/ru/research.html"{{active-research}}>Исследование</a>
+      <a href="{{root}}/ru/blog.html"{{active-blog}}>Блог</a>
+      <a href="{{root}}/ru/team.html"{{active-team}}>Команда</a>
+      <span aria-label="Язык" class="lang-switch">
+        <strong>RU</strong> |
+        <a href="{{lang-url}}" lang="en">EN</a>
+      </span>
+    </nav>
+  </div>
+</header>

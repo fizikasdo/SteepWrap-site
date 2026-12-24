@@ -1,0 +1,21 @@
+<header>
+  <div class="container nav">
+    <!-- Logo with stylized vector leaf icon -->
+    <a class="logo" href="{{root}}/en/">
+      <!-- @include partials/logo-icon.html -->
+      <span>SteppeWrap</span>
+    </a>
+
+    <!-- Main navigation and language switcher -->
+    <nav aria-label="Main navigation">
+      <a href="{{home-href}}"{{active-home}}>{{home-label}}</a>
+      <a href="{{root}}/en/research.html"{{active-research}}>Research</a>
+      <a href="{{root}}/en/blog.html"{{active-blog}}>Blog</a>
+      <a href="{{root}}/en/team.html"{{active-team}}>Team</a>
+      <span aria-label="Language" class="lang-switch">
+        <a href="{{lang-url}}" lang="ru">RU</a> |
+        <strong>EN</strong>
+      </span>
+    </nav>
+  </div>
+</header>

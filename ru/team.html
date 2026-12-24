@@ -14,26 +14,7 @@
 <body>
 
   <!-- ШАПКА САЙТА -->
-  <header>
-    <div class="container nav">
-      <a class="logo" href="../">
-        <svg class="logo-leaf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
-          <path d="M2 21c0-3 1.85-5.36 5.08-6"/>
-        </svg>
-        <span>SteppeWrap</span>
-      </a>
-      <nav aria-label="Основная навигация">
-        <a href="../">Главная</a>
-        <a href="./research.html">Исследование</a>
-        <a href="./team.html" aria-current="page">Команда</a>
-        <span aria-label="Язык" class="lang-switch">
-          <strong>RU</strong> |
-          <a href="../en/team.html" lang="en">EN</a>
-        </span>
-      </nav>
-    </div>
-  </header>
+  <!-- @include partials/header-ru.html root=".." home-href="../" home-label="Главная" active="team" lang-url="../en/team.html" -->
 
   <!-- ОСНОВНОЙ КОНТЕНТ: УЧАСТНИКИ ПРОЕКТА -->
   <main>
@@ -126,11 +107,6 @@
   </main>
 
   <!-- ПОДВАЛ САЙТА -->
-  <footer>
-    <div class="container">
-      <p><strong>SteppeWrap</strong> · Исследование и разработка упаковочных материалов</p>
-      <p>Школьный исследовательский проект.</p>
-    </div>
-  </footer>
+  <!-- @include partials/footer-ru.html -->
 </body>
 </html>

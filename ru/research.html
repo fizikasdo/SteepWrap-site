@@ -14,27 +14,7 @@
 <body>
 
   <!-- ШАПКА САЙТА -->
-  <header>
-    <div class="container nav">
-      <a class="logo" href="../">
-        <svg class="logo-leaf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
-          <path d="M2 21c0-3 1.85-5.36 5.08-6"/>
-        </svg>
-        <span>SteppeWrap</span>
-      </a>
-      
-      <nav aria-label="Основная навигация">
-        <a href="../">Главная</a>
-        <a href="./research.html" aria-current="page">Исследование</a>
-        <a href="./team.html">Команда</a>
-        <span aria-label="Язык" class="lang-switch">
-          <strong>RU</strong> |
-          <a href="../en/research.html" lang="en">EN</a>
-        </span>
-      </nav>
-    </div>
-  </header>
+  <!-- @include partials/header-ru.html root=".." home-href="../" home-label="Главная" active="research" lang-url="../en/research.html" -->
  
   <!-- ОСНОВНОЙ КОНТЕНТ СТРАНИЦЫ ИССЛЕДОВАНИЯ -->
   <main>
@@ -58,8 +38,7 @@
                 src="../src/assets/images/testing_measurement_1791735070247.jpg" 
                 alt="Лабораторные испытания и оценка характеристик образцов"
                 class="hero-image"
-                referrerPolicy="no-referrer"
-              />
+              >
               <div class="hero-caption">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <circle cx="12" cy="12" r="10"/>
@@ -127,7 +106,7 @@
       <section>
         <h2>Ответственный подход к разработке</h2>
         <p>
-          SteepWrap объединяет экспериментальную работу, анализ данных
+          SteppeWrap объединяет экспериментальную работу, анализ данных
           и поиск перспективных решений в области упаковочных материалов.
           Подробности технической реализации и разработки будут раскрыты
           в объёме, допустимом после соответствующей проверки.
@@ -135,20 +114,11 @@
       </section>
 
       <!-- Принцип работы -->
-      <div class="note">
-        <strong>Наш принцип:</strong>
-        научные утверждения должны соответствовать фактическим данным,
-        а выводы — учитывать ограничения исследования.
-      </div>
+      <!-- @include partials/note-ru.html -->
     </div>
   </main>
 
   <!-- ПОДВАЛ САЙТА -->
-  <footer>
-    <div class="container">
-      <p><strong>SteppeWrap</strong> — школьный исследовательский проект.</p>
-      <p>Материалы публикуются после соответствующей проверки.</p>
-    </div>
-  </footer>
+  <!-- @include partials/footer-ru.html -->
 </body>
 </html>
